@@ -6,8 +6,8 @@
 
 ## Features
 -   **Real-time Visualization:** Interactive 3D maps of heat vulnerability.
--   **AI-Powered Analysis:** Machine learning models trained on real Sentinel/Landsat data.
--   **City-Scale:** Currently live in **New Delhi, India**.
+-   **AI-Powered Analysis:** Landsat 8 land-surface temperature and vegetation (NDVI), plus building density from footprints, scored on a 100 m grid.
+-   **City-Scale:** Built for **Ramapuram, Chennai, India**. The hosted map's data server is currently offline.
 
 ![Visualization Demo](HotSpots-AI/public/hotspots.png)
 
@@ -20,8 +20,8 @@
 
 1.  **Clone the repo:**
     ```bash
-    git clone https://github.com/deepanjan1011/hotspots.git
-    cd hotspots
+    git clone https://github.com/sanjeevan2005/heatshield.git
+    cd heatshield
     ```
 
 2.  **Run Frontend** (from `HotSpots-AI`):
